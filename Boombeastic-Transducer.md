@@ -13,7 +13,15 @@ made by [tzikis](http://tzikis.com)
 
 ## Bill of Materials
 
-Coming Soon
+|  Name |  Manufacturer/Publisher | Link  |  Qty |
+|---|---|---|---|
+|  3D Printed Parts |  Resin.io | [Bottom](https://www.dropbox.com/s/ocz6o5h41c6sa5w/boombeastic%20compact%20v1.stl?dl=0) / [Top](https://www.dropbox.com/s/qafylqf9se5uvyw/boombeastic%20compact%20cap%20v1.stl?dl=0)  | 1  |
+|  Adafruit MAX98357 I2S Class-D Mono Amp | Adafruit  |  [Adafruit](https://www.adafruit.com/product/3006) / [Pimoroni](https://shop.pimoroni.com/products/adafruit-i2s-3w-class-d-amplifier-breakout-max98357a) |  1 |
+| Raspberry Pi Zero W  |  Raspberry Foundation |  [Adafruit](https://www.adafruit.com/product/3400) / [Pimoroni](https://shop.pimoroni.com/products/raspberry-pi-zero-w) |  1 |
+| Micro SD card (at least 4GB and class 10), we recommend the [SanDisk Ultra](https://www.sandisk.com/home/memory-cards/microsd-cards/ultra-microsd) | Amazon  | [co.uk](https://www.amazon.co.uk/SanDisk-Ultra-MicroSDHC-Memory-Adapter/dp/B00M55C0VU) / [com](https://www.amazon.com/SanDisk-Class-Micro-Adapter-SDSDQUA-008G-A11A/dp/B0085EG6OW/) / [it](https://www.amazon.it/SanDisk-Imaging-Memoria-MicroSDHC-Adattatore/dp/B00MBTKT6S)  |  1 |
+|  Raspberry Pi Universal Power Supply (Black 2.5A Power Supply) |  Raspberry Foundation/Adafruit |  [Pimoroni](https://shop.pimoroni.com/products/raspberry-pi-universal-power-supply) / [Adafruit](https://www.adafruit.com/products/1995) |  1 |
+| Large Surface Transducer with Wires - 4 Ohm 5 Watt  | Adafruit  |  [Adafruit](https://www.adafruit.com/product/1784) |  1 |
+| Custom Raspberry Pi Hat  | Resin.io  | [EAGLE Files](https://www.dropbox.com/s/bivp2vvp45i026t/Boombeastic%20Zero.zip?dl=0)  | 1  |
 
 ## Assembly
 
