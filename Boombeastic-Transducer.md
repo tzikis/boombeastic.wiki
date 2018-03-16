@@ -5,6 +5,9 @@ What’s special about this is that the Boombeastic Transducer doesn’t have a 
 
 To put simply, speakers vibrate their conical-shaped front side, which causes sound (vibrations in the air). A transducer vibrates a whole surface (a table, a desk, a window, a chair, even your own skull if you put it on your head!) making that surface into a speaker.
 
+And it looks like this:
+![](https://www.dropbox.com/s/v5p5i1rjwbv0vid/IMG_4747.JPG?raw=1)
+
 Intrigued? Take a look at [this video](https://youtu.be/XXOpyM1k5eI)!
 
 Of course, a Friday Hack wouldn’t be anything without some 3D printed parts and a custom PCB to replace a couple of cables, so we did that too! They are definitely not necessary, but how else would we geek out?
