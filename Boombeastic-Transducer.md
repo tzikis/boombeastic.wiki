@@ -27,8 +27,8 @@ made by [tzikis](http://tzikis.com)
 
 Step 1. Solder ALL THE THINGS
 
-
-[This](https://www.dropbox.com/s/meooy04po83fmxs/IMG_4740.JPG?dl=0) will be the end result, albeit with a better looking, factory-made PCB
+![](https://www.dropbox.com/s/meooy04po83fmxs/IMG_4740.JPG?raw=1)
+This will be the end result, albeit with a better looking, factory-made PCB
 
 Start by soldering the Adafruit MAX98357 I2S Class-D Mono Amp. Make sure it’s facing like the picture above. First, solder the 2-pin Screw Terminal, then solder the male headers on the top side of the board. Then solder the terminals to the Custom Raspberry Pi Hat. Finally, solder the Custom Raspberry Pi Hat to the Rapsberry Pi Zero W
 
@@ -37,8 +37,8 @@ Step 2. Add your SD card. We’re assuming you’ve already programmed it with R
 Step 3. Connect the Transducer
 Pass the Transducer’s cable through the small hole in the 3D Printed Bottom Part, then connect the ends to the Screw Terminals. You should have something like this:
 
-[First Picture](https://www.dropbox.com/s/2x6tmhyjv3oxkqf/IMG_4741.JPG?dl=0)
-[Second Picture](https://www.dropbox.com/s/hrevauhzeb3gchp/IMG_4742.JPG?dl=0)
+![](https://www.dropbox.com/s/2x6tmhyjv3oxkqf/IMG_4741.JPG?raw=1)
+![](https://www.dropbox.com/s/hrevauhzeb3gchp/IMG_4742.JPG?raw=1)
 
 Note that we’ve added some double-sided tape to the Transducer’s top side, so that we can stick the Bottom 3D Printed part to it and it will stay stable. We’ve also done the same to stick the Transducer to the table, and we definitely recommend this if you’re going to keep it stationary, because it seems to improve sound quite a bit.
 
