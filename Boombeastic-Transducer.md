@@ -35,7 +35,7 @@ This will be the end result, albeit with a better looking, factory-made PCB
 
 Start by soldering the Adafruit MAX98357 I2S Class-D Mono Amp. Make sure it’s facing like the picture above. First, solder the 2-pin Screw Terminal, then solder the male headers on the top side of the board. Then solder the terminals to the Custom Raspberry Pi Hat. Finally, solder the Custom Raspberry Pi Hat to the Rapsberry Pi Zero W
 
-Step 2. Add your SD card. We’re assuming you’ve already programmed it with Resin.io
+Step 2. Add your SD card. We’re assuming you’ve already programmed it with Resin.io. If not, follow [this guide](https://github.com/resin-io-projects/boombeastic/wiki/Provisioning) for Provisioning your device with the necessary software.
 
 Step 3. Connect the Transducer
 Pass the Transducer’s cable through the small hole in the 3D Printed Bottom Part, then connect the ends to the Screw Terminals. You should have something like this:
@@ -50,5 +50,4 @@ Stick the Raspberry Pi Zero onto the Bottom 3D Printed Part, in the special hold
 
 Step 4. You’re done! Plug in the cable and power it up!
 
-
-
+If you have more questions about the software, configuration, etc, visit the [original project's wiki](https://github.com/resin-io-projects/boombeastic/wiki)
