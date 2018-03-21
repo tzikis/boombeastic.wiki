@@ -6,7 +6,7 @@ What’s special about this is that the Boombeastic Transducer doesn’t have a 
 To put simply, speakers vibrate their conical-shaped front side, which causes sound (vibrations in the air). A transducer vibrates a whole surface (a table, a desk, a window, a chair, even your own skull if you put it on your head!) making that surface into a speaker.
 
 And it looks like this:
-![](https://www.dropbox.com/s/v5p5i1rjwbv0vid/IMG_4747.JPG?raw=1)
+![](https://www.dropbox.com/s/q6lcwrt3y9aq4so/IMG_4760.JPG?raw=1)
 
 Intrigued? Take a look at [this video](https://youtu.be/XXOpyM1k5eI)!
 
@@ -30,7 +30,7 @@ made by [tzikis](http://tzikis.com)
 
 Step 1. Solder ALL THE THINGS
 
-![](https://www.dropbox.com/s/meooy04po83fmxs/IMG_4740.JPG?raw=1)
+![](https://www.dropbox.com/s/juqddfp30gr42nc/IMG_4758.JPG?raw=1)
 This will be the end result, albeit with a better looking, factory-made PCB
 
 Start by soldering the Adafruit MAX98357 I2S Class-D Mono Amp. Make sure it’s facing like the picture above. First, solder the 2-pin Screw Terminal, then solder the male headers on the top side of the board. Then solder the terminals to the Custom Raspberry Pi Hat. Finally, solder the Custom Raspberry Pi Hat to the Rapsberry Pi Zero W
