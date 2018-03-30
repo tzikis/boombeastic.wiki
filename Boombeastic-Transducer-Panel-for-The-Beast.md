@@ -11,6 +11,7 @@ made by [tzikis](http://tzikis.com)
 
 |  Name |  Manufacturer/Publisher | Link  |  Qty |
 |---|---|---|---|
+|  M4x40mm Screws & M4 Nuts (or similar Imperial) |  Hardware Supply Stores | N/A  | 1  |
 |  Laser Cut Wood (7 Layers - 305x305mm, 4mm thick) |  Resin.io | [Link](https://drive.google.com/drive/folders/1GoXpvcX9NY8TH5EPBhye8Uix7MqvZ2ZF?usp=sharing)  | 1  |
 |  Adafruit I2S 3W Stereo Speaker Bonnet for Raspberry Pi - Mini Kit | Adafruit  |  [Adafruit](https://www.adafruit.com/product/3346) |  1 |
 | Raspberry Pi Zero W  |  Raspberry Foundation |  [Adafruit](https://www.adafruit.com/product/3400)/[Pimoroni](https://shop.pimoroni.com/products/raspberry-pi-zero-w) |  1 |
