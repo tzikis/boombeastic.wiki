@@ -5,6 +5,8 @@ What’s special about this is that the it doesn’t have a speaker*, like the B
 
 *To put simply, speakers vibrate their conical-shaped front side, which causes sound (vibrations in the air). A transducer vibrates a whole surface (a table, a desk, a window, a chair, even your own skull if you put it on your head!) making that surface into a speaker.
 
+![](https://www.dropbox.com/s/20lt9a72g4s3w43/IMG_4775.JPG?raw=1)
+
 made by [tzikis](http://tzikis.com)
 
 ## Bill of Materials
@@ -21,7 +23,7 @@ made by [tzikis](http://tzikis.com)
 
 ## Media
 
-We've made a cut-down version of this device as a demo. Here's a [video](https://youtu.be/40LhipI6SZE) and [some](https://www.dropbox.com/s/48s2rao3dd0a6es/IMG_4776.JPG?raw=1) [pictures](https://www.dropbox.com/s/oi2lc8i266pov4c/IMG_4778.JPG?raw=1). For this demo, we're using 4mm MDF wood and Black Allen-head M4 bolts. We do recommend using Plywood or something similar, at least for the front panel, to make the device look even better.
+We've made a cut-down version of this device as a demo. Here's a [video](https://youtu.be/40LhipI6SZE) and [some](https://www.dropbox.com/s/48s2rao3dd0a6es/IMG_4776.JPG?dl=0) [pictures](https://www.dropbox.com/s/oi2lc8i266pov4c/IMG_4778.JPG?dl=0). For this demo, we're using 4mm MDF wood and Black Allen-head M4 bolts. We do recommend using Plywood or something similar, at least for the front panel, to make the device look even better.
 
 ## Assembly
 
