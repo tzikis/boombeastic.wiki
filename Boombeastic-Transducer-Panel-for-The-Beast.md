@@ -11,7 +11,7 @@ made by [tzikis](http://tzikis.com)
 
 |  Name |  Manufacturer/Publisher | Link  |  Qty |
 |---|---|---|---|
-|  Laser Cut Wood (7 Layers - 4mm) |  Resin.io | [Link](https://drive.google.com/drive/folders/1GoXpvcX9NY8TH5EPBhye8Uix7MqvZ2ZF?usp=sharing)  | 1  |
+|  Laser Cut Wood (7 Layers - 305x305mm, 4mm thick) |  Resin.io | [Link](https://drive.google.com/drive/folders/1GoXpvcX9NY8TH5EPBhye8Uix7MqvZ2ZF?usp=sharing)  | 1  |
 |  Adafruit I2S 3W Stereo Speaker Bonnet for Raspberry Pi - Mini Kit | Adafruit  |  [Adafruit](https://www.adafruit.com/product/3346) |  1 |
 | Raspberry Pi Zero W  |  Raspberry Foundation |  [Adafruit](https://www.adafruit.com/product/3400)/[Pimoroni](https://shop.pimoroni.com/products/raspberry-pi-zero-w) |  1 |
 | Micro SD card (at least 4GB and class 10), we recommend the [SanDisk Ultra](https://www.sandisk.com/home/memory-cards/microsd-cards/ultra-microsd) | Amazon  | [co.uk](https://www.amazon.co.uk/SanDisk-Ultra-MicroSDHC-Memory-Adapter/dp/B00M55C0VU)/[com](https://www.amazon.com/SanDisk-Class-Micro-Adapter-SDSDQUA-008G-A11A/dp/B0085EG6OW/)/[it](https://www.amazon.it/SanDisk-Imaging-Memoria-MicroSDHC-Adattatore/dp/B00MBTKT6S)  |  1 |
