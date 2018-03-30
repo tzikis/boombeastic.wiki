@@ -11,7 +11,7 @@ made by [tzikis](http://tzikis.com)
 
 |  Name |  Manufacturer/Publisher | Link  |  Qty |
 |---|---|---|---|
-|  Laser Cut Acrylics |  Resin.io | [Link](https://drive.google.com/drive/folders/1GoXpvcX9NY8TH5EPBhye8Uix7MqvZ2ZF?usp=sharing)  | 1  |
+|  Laser Cut Wood (7 Layers - 4mm) |  Resin.io | [Link](https://drive.google.com/drive/folders/1GoXpvcX9NY8TH5EPBhye8Uix7MqvZ2ZF?usp=sharing)  | 1  |
 |  Adafruit I2S 3W Stereo Speaker Bonnet for Raspberry Pi - Mini Kit | Adafruit  |  [Adafruit](https://www.adafruit.com/product/3346) |  1 |
 | Raspberry Pi Zero W  |  Raspberry Foundation |  [Adafruit](https://www.adafruit.com/product/3400)/[Pimoroni](https://shop.pimoroni.com/products/raspberry-pi-zero-w) |  1 |
 | Micro SD card (at least 4GB and class 10), we recommend the [SanDisk Ultra](https://www.sandisk.com/home/memory-cards/microsd-cards/ultra-microsd) | Amazon  | [co.uk](https://www.amazon.co.uk/SanDisk-Ultra-MicroSDHC-Memory-Adapter/dp/B00M55C0VU)/[com](https://www.amazon.com/SanDisk-Class-Micro-Adapter-SDSDQUA-008G-A11A/dp/B0085EG6OW/)/[it](https://www.amazon.it/SanDisk-Imaging-Memoria-MicroSDHC-Adattatore/dp/B00MBTKT6S)  |  1 |
@@ -22,24 +22,28 @@ made by [tzikis](http://tzikis.com)
 
 Step 1. Solder ALL THE THINGS
 
-![](https://www.dropbox.com/s/juqddfp30gr42nc/IMG_4758.JPG?raw=1)
-This will be the end result, albeit with a better looking, factory-made PCB
-
-Start by soldering the Adafruit MAX98357 I2S Class-D Mono Amp. Make sure it’s facing like the picture above. First, solder the 2-pin Screw Terminal, then solder the male headers on the top side of the board. Then solder the terminals to the Custom Raspberry Pi Hat. Finally, solder the Custom Raspberry Pi Hat to the Rapsberry Pi Zero W
+Depending on what kind of form you got the Adafruit Bonnet in, you may need to solder the 2X20-pin header and the Screw terminals to the board
 
 Step 2. Add your SD card. We’re assuming you’ve already programmed it with Resin.io. If not, follow [this guide](https://github.com/resin-io-projects/boombeastic/wiki/Provisioning) for Provisioning your device with the necessary software.
 
-Step 3. Connect the Transducer
-Pass the Transducer’s cable through the small hole in the 3D Printed Bottom Part, then connect the ends to the Screw Terminals. You should have something like this:
+Step 3. Add the Adafruit Bonnet on top of the Raspberry Pi Zero W. Make sure it's a snug fit
 
-![](https://www.dropbox.com/s/2x6tmhyjv3oxkqf/IMG_4741.JPG?raw=1)
-![](https://www.dropbox.com/s/hrevauhzeb3gchp/IMG_4742.JPG?raw=1)
+Step 4. Connect the Transducers
 
-Note that we’ve added some double-sided tape to the Transducer’s top side, so that we can stick the Bottom 3D Printed part to it and it will stay stable. We’ve also done the same to stick the Transducer to the table, and we definitely recommend this if you’re going to keep it stationary, because it seems to improve sound quite a bit.
+Screw the Transducers to the screw terminals on the Adafruit Bonnet, making sure the Red cables connect to the + signs of the screw terminals and the Black cables go to the - signs.
 
-Step 4. Put Everything Together
-Stick the Raspberry Pi Zero onto the Bottom 3D Printed Part, in the special holding notch. Then, plug the Top 3D Printed Part onto the Bottom 3D Printed Part, making sure that the orientation is such that the window of the Top 3D Printed Part is in the same side as the micro-USB connector of the Raspberry Pi Zero W, so that you can plug in the cable. 
+Step 5. Put Everything Together
 
-Step 4. You’re done! Plug in the cable and power it up!
+Start with Layer 7, and lay it on a table facing down (the Beast logo should be facing the table). Add the screws with the screw heads being below Layer 7 and the screws protruding upwards.
+
+Then, add Layer 6 & 5, and add the Transducers, making sure their cables go into the grooves of the laser cut acrylics.
+
+Note that we’ve added some double-sided tape to the Transducers top side, so that it will conduct vibrations better to the wood. Depending on the exact thickness of your wood, you may also need to "fill in" with some paper where the Transducers meet the next layer (Layer 4), so that the Transducers are "sandwiched" nice and snuggly. Otherwise, they will vibrate, but they will not make the wood vibrate therefore reducing the output sound a lot.
+
+Next, add Layers 4, 3, and 2. Make sure they are nicely sandwiched, and the Raspberry Pi is snuggly in place.
+
+Finally, connect the power supply to the micro-USB power slot on the Raspberry Pi Zero W, and add Layer 1 to close the assembly. Add the nuts and screw nicely.
+
+Step 6. You’re done! Plug in the cable and power it up!
 
 If you have more questions about the software, configuration, etc, visit the [original project's wiki](https://github.com/resin-io-projects/boombeastic/wiki)
