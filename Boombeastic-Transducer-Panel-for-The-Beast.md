@@ -19,6 +19,10 @@ made by [tzikis](http://tzikis.com)
 |  Raspberry Pi Universal Power Supply (Black 2.5A Power Supply) |  Raspberry Foundation/Adafruit |  [Pimoroni](https://shop.pimoroni.com/products/raspberry-pi-universal-power-supply)/[Adafruit](https://www.adafruit.com/products/1995) |  1 |
 | Bone Conductor Transducer with Wires - 8 Ohm 1 Watt  | Adafruit  |  [Adafruit](https://www.adafruit.com/product/1674) |  2 |
 
+## Media
+
+We've made a cut-down version of this device as a demo. Here's a [video](https://youtu.be/40LhipI6SZE) and [some](https://www.dropbox.com/s/48s2rao3dd0a6es/IMG_4776.JPG?raw=1) [pictures](https://www.dropbox.com/s/oi2lc8i266pov4c/IMG_4778.JPG?raw=1). For this demo, we're using 4mm MDF wood and Black Allen-head M4 bolts. We do recommend using Plywood or something similar, at least for the front panel, to make the device look even better.
+
 ## Assembly
 
 Step 1. Solder ALL THE THINGS
