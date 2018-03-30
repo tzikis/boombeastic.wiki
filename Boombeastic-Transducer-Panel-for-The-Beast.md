@@ -16,7 +16,7 @@ made by [tzikis](http://tzikis.com)
 | Raspberry Pi Zero W  |  Raspberry Foundation |  [Adafruit](https://www.adafruit.com/product/3400)/[Pimoroni](https://shop.pimoroni.com/products/raspberry-pi-zero-w) |  1 |
 | Micro SD card (at least 4GB and class 10), we recommend the [SanDisk Ultra](https://www.sandisk.com/home/memory-cards/microsd-cards/ultra-microsd) | Amazon  | [co.uk](https://www.amazon.co.uk/SanDisk-Ultra-MicroSDHC-Memory-Adapter/dp/B00M55C0VU)/[com](https://www.amazon.com/SanDisk-Class-Micro-Adapter-SDSDQUA-008G-A11A/dp/B0085EG6OW/)/[it](https://www.amazon.it/SanDisk-Imaging-Memoria-MicroSDHC-Adattatore/dp/B00MBTKT6S)  |  1 |
 |  Raspberry Pi Universal Power Supply (Black 2.5A Power Supply) |  Raspberry Foundation/Adafruit |  [Pimoroni](https://shop.pimoroni.com/products/raspberry-pi-universal-power-supply)/[Adafruit](https://www.adafruit.com/products/1995) |  1 |
-| Bone Conductor Transducer with Wires - 8 Ohm 1 Watt  | Adafruit  |  [Adafruit](https://www.adafruit.com/product/1674) |  1 |
+| Bone Conductor Transducer with Wires - 8 Ohm 1 Watt  | Adafruit  |  [Adafruit](https://www.adafruit.com/product/1674) |  2 |
 
 ## Assembly
 
